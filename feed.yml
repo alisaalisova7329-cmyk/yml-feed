@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-22T12:00:00+03:00">
+  <shop>
+    <name>Студия дизайна Олеси Шворовой</name>
+    <company>Студия дизайна Олеси Шворовой</company>
+    <url>https://design-interior-olesyashvorova.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Исполнитель</category>
+      <category id="19" parentId="1">Дизайнеры</category>
+    </categories>
+    <sets>
+      <set id="s1">
+        <name>Ландшафтный дизайн в Новосибирске</name>
+        <url>https://design-interior-olesyashvorova.ru/landscape-design</url>
+      </set>
+      <set id="s2">
+        <name>Дизайн интерьера в Новосибирске</name>
+        <url>https://design-interior-olesyashvorova.ru/interior-design</url>
+      </set>
+    </sets>
+    <offers>
+      <offer id="611638270463">
+        <name>Студия дизайна Олеси Шворовой</name>
+        <url>https://design-interior-olesyashvorova.ru/landscape-design</url>
+        <price from="true">2499</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>19</categoryId>
+        <set-ids>s1</set-ids>
+        <picture>https://static.tildacdn.com/stor6535-3437-4231-b538-653663363533/1187ff1a3d958d160261c8c10125548b.jpg</picture>
+        <description>Ландшафтный дизайн — эскизный (от 2499 руб./сотка), базовый (от 4499 руб./сотка) и максимальный проект (от 8499 руб./сотка)</description>
+        <sales_notes>Цена за сотку</sales_notes>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">3</param>
+        <param name="Регион">Новосибирская область</param>
+        <param name="Конверсия">10</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Об исполнителе">Студия дизайна Олеси Шворовой: дизайн интерьеров и ландшафтный дизайн от идеи и 3D-визуализации до полной реализации. Очно в Новосибирске и дистанционно.</param>
+      </offer>
+      <offer id="324135271933">
+        <name>Студия дизайна Олеси Шворовой</name>
+        <url>https://design-interior-olesyashvorova.ru/interior-design</url>
+        <price from="true">599</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>19</categoryId>
+        <set-ids>s2</set-ids>
+        <picture>https://static.tildacdn.com/stor3037-6230-4762-b361-613866383563/4bd96d7f4fefbfa951aa014ea8898eea.png</picture>
+        <description>Дизайн интерьера — планировочное решение (от 599 руб./м²), базовый (от 999 руб./м²), максимальный (от 1699 руб./м²) и под ключ (от 16999 руб./м²)</description>
+        <sales_notes>Цена за м²</sales_notes>
+        <param name="Рейтинг">0</param>
+        <param name="Число отзывов">0</param>
+        <param name="Годы опыта">3</param>
+        <param name="Регион">Новосибирская область</param>
+        <param name="Конверсия">10</param>
+        <param name="Организация">true</param>
+        <param name="Выполняется удаленно">true</param>
+        <param name="Выполняется по адресу заказчика">true</param>
+        <param name="Об исполнителе">Студия дизайна Олеси Шворовой: дизайн интерьеров и ландшафтный дизайн от идеи и 3D-визуализации до полной реализации. Очно в Новосибирске и дистанционно.</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
